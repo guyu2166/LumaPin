@@ -1,0 +1,22 @@
+# Build outputs and local verification artifacts
+*.exe
+*.dll
+*.pdb
+*.log
+*.tmp
+*.zip
+/src/LumaPin.ico
+/tests/*.png
+/build/*
+!/build/Icon.cs
+/release/
+/bin/
+/obj/
+.vs/
+.vscode/
+*.user
+settings.ini
+.env
+.env.*
+Thumbs.db
+Desktop.ini

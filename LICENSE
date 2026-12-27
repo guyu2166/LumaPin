@@ -1,0 +1,45 @@
+LumaPin 非商业使用许可协议（第 1 版）
+LumaPin Noncommercial License, version 1
+
+Copyright © 2026 guyu2166
+https://github.com/guyu2166/LumaPin
+
+1. 适用范围
+
+本协议适用于本项目中由许可人提供的源代码、可执行程序、图标、文档和测试材料（合称“本软件”）。已单独标明许可条件的第三方材料遵循各自的许可条款。
+
+2. 非商业授权
+
+在遵守本协议的前提下，许可人免费授予你一项全球范围、非独占的许可，允许你仅为非商业目的使用、运行、研究、复制、修改本软件，创建衍生作品，并免费分享原版或修改版的源代码及可执行文件。允许的用途包括个人日常使用、学习和不以商业利益为目的的教学、研究与交流。
+
+3. 禁止商用
+
+未经许可人事先书面授权，不得以获取商业利益或报酬为目的，直接或间接使用本软件的全部或部分，包括修改版及衍生作品。禁止的用途包括但不限于下列行为。
+
+  - 销售、出租、收费分发本软件，或以付费下载、订阅、广告变现等方式利用本软件获利。
+  - 在营利性业务运营或有偿工作中使用本软件，包括企业内部业务使用、为客户提供有偿服务或完成商业交付。
+  - 将本软件集成、捆绑或部署到商业产品、付费服务或其他用于营利的系统中，即使不对本软件单独收费。
+
+免费提供、修改名称或修改代码均不免除上述限制。需要商业使用授权时，请另行联系许可人。
+
+4. 再分发条件
+
+分享本软件或其修改版、衍生作品时，请附上本协议全文，保留原有版权声明和项目地址，并清楚说明你所作的修改。再分发时必须保留本协议对本软件及其修改版和衍生作品的非商业限制。不得暗示原作者为修改版背书。
+
+5. 权利保留
+
+本协议不授予商标权。未明确授予的权利由各权利人保留。本协议不改变你对自己截取、导入或创作的内容享有的权利，也不授予你对他人内容的额外权利。适用法律规定无需许可即可行使的权利不受本协议限制。
+
+6. 终止与免责
+
+违反本协议时，本协议授予你的许可自动终止。在法律允许的范围内，本软件按现状提供，不作任何明示或默示担保。许可人不对使用或无法使用本软件造成的损失承担责任，法律规定不得排除的责任除外。
+
+English summary (the Chinese terms above govern)
+
+You may use, study, copy, modify and share this software and derivative works
+free of charge for noncommercial purposes only. Commercial use requires prior
+written permission from the licensor. This includes resale, monetization,
+commercial bundling, internal business use and paid services. Redistribution
+must retain this license, the copyright notice, the project URL and the
+noncommercial restriction. Identify your changes. The software is provided
+as is, without warranty to the extent permitted by law.
